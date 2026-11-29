@@ -3,4 +3,4 @@ node_modules/
 
 CLAUDE.md
 .DS_Store
-config.bat
+.env*
